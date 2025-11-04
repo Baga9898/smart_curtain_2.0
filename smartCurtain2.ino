@@ -112,6 +112,10 @@ void updateBlinking() {
       }
     }
   }
+
+  if (blinkCount == 0 && currentMode == MANUAL_MODE) {
+    digitalWrite(MANUAL_MODE_LED_PIN, HIGH);
+  }
 }
 
 void lightBlinking(int times) {
